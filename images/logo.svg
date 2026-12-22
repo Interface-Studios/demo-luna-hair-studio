@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56" role="img" aria-label="Luna Hair Studio">
+  
+  <g transform="translate(8, 8)">
+    <path d="M24 6c-9.94 0-18 8.06-18 18s8.06 18 18 18c3.62 0 7-1.07 9.83-2.91C26.52 37.98 21.5 31.62 21.5 24S26.52 10.02 33.83 8.91C31 7.07 27.62 6 24 6z" fill="none" stroke="#B76E79" stroke-width="1.8" stroke-linejoin="round" />
+  </g>
+  
+  <text x="54" y="31" font-family="&#39;Cormorant Garamond&#39;, Georgia, serif" font-size="25" font-weight="500" fill="#232021" letter-spacing="4.5">LUNA</text>
+  <text x="55" y="45" font-family="Jost, -apple-system, sans-serif" font-size="9.5" font-weight="500" fill="#B76E79" letter-spacing="3.2">HAIR STUDIO</text>
+</svg>

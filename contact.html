@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking — Luna Hair Studio, Cape Town</title>
+  <meta name="description" content="Book your appointment at Luna Hair Studio, 8 Kloof Street, Gardens, Cape Town. Call 021 555 0177 or email book@lunahair.example.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking — Luna Hair Studio">
+  <meta property="og:description" content="Visit us on Kloof Street in Gardens or request your next hair and beauty appointment online.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_ZA">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Identical Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Luna Hair Studio Home">
+        <img src="images/logo.svg" alt="Luna Hair Studio logo" width="280" height="56">
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <a href="contact.html" class="header-book-btn">Book now</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-subpage">
+      <img
+        class="hero-bg"
+        src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=80"
+        alt="Luna Hair Studio booking and consultation counter"
+        width="1600"
+        height="900"
+        loading="eager"
+      >
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Reservations</span>
+        <h1>Book & Contact</h1>
+        <p>We look forward to welcoming you to 8 Kloof Street in Gardens.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <!-- Studio Info & Find Us -->
+          <div>
+            <div class="panel reveal">
+              <span class="eyebrow">Visit Us</span>
+              <h2>Studio details</h2>
+              <ul class="info-list">
+                <li>
+                  <strong>Phone</strong>
+                  <a href="tel:0215550177">021 555 0177</a>
+                </li>
+                <li>
+                  <strong>Email</strong>
+                  <a href="mailto:book@lunahair.example">book@lunahair.example</a>
+                </li>
+                <li>
+                  <strong>Address</strong>
+                  8 Kloof Street, Gardens, Cape Town, 8001
+                </li>
+                <li>
+                  <strong>Opening Hours</strong>
+                  Tuesday to Friday 09:00 to 18:00<br>
+                  Saturday 08:00 to 15:00<br>
+                  Sunday and Monday closed
+                </li>
+              </ul>
+            </div>
+
+            <div class="map-box reveal">
+              <strong>Find us</strong>
+              <p style="margin-top: 6px;">8 Kloof Street, Gardens, Cape Town, 8001</p>
+              <p style="font-size: 0.92rem;">Tucked along the tree-lined upper stretch of Kloof Street, opposite the café terrace.</p>
+            </div>
+          </div>
+
+          <!-- Booking Form -->
+          <div class="panel reveal">
+            <span class="eyebrow">Appointment Request</span>
+            <h2>Request an appointment</h2>
+            <p style="margin-bottom: 20px;">Share your preferred service and date, and we will confirm availability shortly.</p>
+
+            <form action="#" method="post">
+              <div class="field">
+                <label for="book-name">Name</label>
+                <input type="text" id="book-name" name="name" class="control" placeholder="Your full name" required>
+              </div>
+
+              <div class="field">
+                <label for="book-phone">Phone</label>
+                <input type="tel" id="book-phone" name="phone" class="control" placeholder="021 555 0000" required>
+              </div>
+
+              <div class="field">
+                <label for="book-email">Email</label>
+                <input type="email" id="book-email" name="email" class="control" placeholder="you@example.com" required>
+              </div>
+
+              <div class="field">
+                <label for="book-service">Service</label>
+                <select id="book-service" name="service" class="control">
+                  <option value="Cut and Blow-dry">Cut and Blow-dry (R350)</option>
+                  <option value="Full Colour">Full Colour (R950)</option>
+                  <option value="Balayage">Balayage (R1750)</option>
+                  <option value="Keratin Smoothing">Keratin Smoothing (R1350)</option>
+                  <option value="Braids">Braids (from R700)</option>
+                  <option value="Bridal Package">Bride Package (R2900)</option>
+                  <option value="Beauty Treatment">Beauty Treatment (Manicure / Pedicure / Brows / Lashes)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="book-date">Preferred date</label>
+                <input type="date" id="book-date" name="date" class="control">
+              </div>
+
+              <div class="field">
+                <label for="book-message">Message</label>
+                <textarea id="book-message" name="message" class="control" placeholder="Tell us about your hair goals or any questions..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-rose" style="width: 100%;">Request appointment</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-blush">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Good To Know</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>What is your cancellation policy?</summary>
+            <p>We kindly ask for at least 24 hours notice to reschedule or cancel your appointment so we can offer the time to another guest.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do I need a patch test before colouring?</summary>
+            <p>Yes, if you are a new colour client or haven't had colour with us in over six months, we recommend a quick 48-hour patch test before your appointment.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How far in advance should I make bridal bookings?</summary>
+            <p>We suggest booking bridal hair and makeup trials at least three to six months before your wedding date, especially during the busy Cape Town summer season.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What payment methods do you accept?</summary>
+            <p>We accept all major debit and credit cards, tap-to-pay, instant EFT, and cash at reception.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is parking available near the salon?</summary>
+            <p>Yes, there is street parking along Kloof Street and the neighbouring side streets in Gardens. We recommend arriving five minutes early during peak Saturday mornings.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Identical Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo">
+            <img src="images/logo.svg" alt="Luna Hair Studio logo" width="280" height="56">
+          </a>
+          <p>A luxury hair and beauty studio in Gardens, Cape Town.</p>
+        </div>
+
+        <div>
+          <h4>Navigate</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Studio Details</h4>
+          <ul class="footer-links">
+            <li><a href="tel:0215550177">021 555 0177</a></li>
+            <li><a href="mailto:book@lunahair.example">book@lunahair.example</a></li>
+            <li>8 Kloof Street, Gardens, Cape Town, 8001</li>
+            <li>Tue-Fri 09:00-18:00, Sat 08:00-15:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Luna Hair Studio
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
